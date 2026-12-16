@@ -1,4 +1,4 @@
-### |em desenvolvimento 
+### | em desenvolvimento 
 ##### 《 estudando eletrônica e outras linguagens de programação 
 
 ### | projeto em desenvolvimento:
