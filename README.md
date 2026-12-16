@@ -1,8 +1,8 @@
-### em desenvolvimento 
+## em desenvolvimento 
 ## estudando eletrônica 
 # projeto em desenvolvimento:
- #°olhos robóticos 
- #° corrige IA
+ °olhos robóticos 
+ ° corrige IA
 
 ## linguagens de programação  
 # °Python 
