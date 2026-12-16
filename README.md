@@ -1,11 +1,12 @@
-## em desenvolvimento 
-## estudando eletrônica 
-# projeto em desenvolvimento:
- °olhos robóticos 
- ° corrige IA
+# em desenvolvimento 
+## estudando eletrônica e outras linguagens de programação 
 
-## linguagens de programação  
-# °Python 
+# projeto em desenvolvimento:
+ ## olhos robóticos 
+ ##  corrige IA
+
+# linguagens de programação  
+## Python 
 
 
 
